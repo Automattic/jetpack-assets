@@ -5,11 +5,11 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-constants": "^4.0.2-alpha",
-		"automattic/jetpack-status": "^7.1.5-alpha"
+		"automattic/jetpack-constants": "^4.0.2",
+		"automattic/jetpack-status": "^7.1.5"
 	},
 	"require-dev": {
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"brain/monkey": "^2.6.2",
 		"wikimedia/testing-access-wrapper": "^3.0 || ^4.0",
 		"yoast/phpunit-polyfills": "^4.0.0"
